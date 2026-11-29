@@ -26,8 +26,8 @@ My work spans Java and Node.js services, React and Angular frontends, event-driv
 **Backend & Databases**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,nodejs,python,kafka,postgres,mongodb&theme=dark&perline=10" />
-  <img src="https://skillicons.dev/icons?i=java,spring,nodejs,python,kafka,postgres,mongodb&theme=light&perline=10" alt="Java, Spring Boot, Node.js, Python, Kafka, PostgreSQL, MongoDB" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cspring%2Cnodejs%2Cpython%2Ckafka%2Cpostgres%2Cmongodb&theme=dark&perline=10" />
+  <img src="https://skillicons.dev/icons?i=java%2Cspring%2Cnodejs%2Cpython%2Ckafka%2Cpostgres%2Cmongodb&theme=light&perline=10" alt="Java, Spring Boot, Node.js, Python, Kafka, PostgreSQL, MongoDB" />
 </picture>
 
 <sub>Java · Spring Boot · Node.js · Python · REST APIs · Kafka · PostgreSQL · MongoDB</sub>
@@ -35,8 +35,8 @@ My work spans Java and Node.js services, React and Angular frontends, event-driv
 **Frontend**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,angular,nextjs,redux,tailwind,html,css&theme=dark&perline=10" />
-  <img src="https://skillicons.dev/icons?i=ts,js,react,angular,nextjs,redux,tailwind,html,css&theme=light&perline=10" alt="TypeScript, JavaScript, React, Angular, Next.js, Redux, Tailwind CSS, HTML, CSS" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cangular%2Cnextjs%2Credux%2Ctailwind%2Chtml%2Ccss&theme=dark&perline=10" />
+  <img src="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cangular%2Cnextjs%2Credux%2Ctailwind%2Chtml%2Ccss&theme=light&perline=10" alt="TypeScript, JavaScript, React, Angular, Next.js, Redux, Tailwind CSS, HTML, CSS" />
 </picture>
 
 <sub>TypeScript · JavaScript · React · Angular · Next.js · Redux · Tailwind CSS · HTML & CSS</sub>
@@ -44,8 +44,8 @@ My work spans Java and Node.js services, React and Angular frontends, event-driv
 **DevOps & Infrastructure**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,kubernetes,linux,jenkins,grafana,elasticsearch,git&theme=dark&perline=10" />
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,jenkins,grafana,elasticsearch,git&theme=light&perline=10" alt="Docker, Kubernetes, Linux, Jenkins, Grafana, Elasticsearch, Git" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker%2Ckubernetes%2Clinux%2Cjenkins%2Cgrafana%2Celasticsearch%2Cgit&theme=dark&perline=10" />
+  <img src="https://skillicons.dev/icons?i=docker%2Ckubernetes%2Clinux%2Cjenkins%2Cgrafana%2Celasticsearch%2Cgit&theme=light&perline=10" alt="Docker, Kubernetes, Linux, Jenkins, Grafana, Elasticsearch, Git" />
 </picture>
 
 <sub>Docker · Kubernetes · Linux · Jenkins · Argo CD · Grafana · Elasticsearch · Git</sub>
