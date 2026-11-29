@@ -49,11 +49,3 @@ My work spans Java and Node.js services, React and Angular frontends, event-driv
 </picture>
 
 <sub>Docker · Kubernetes · Linux · Jenkins · Argo CD · Grafana · Elasticsearch · Git</sub>
-
-### Engineering interests
-
-- Distributed systems and microservices
-- Event-driven architecture
-- Cloud-native infrastructure and automation
-- Full-stack application development
-- AI-powered applications
