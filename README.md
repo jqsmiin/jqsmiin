@@ -17,9 +17,9 @@
 
 ### About me
 
-I'm a Full-Stack Software Engineer with 2 years of professional experience building backend services and modern web applications.
+I'm a Full-Stack Software Engineer with 3 years of professional experience building backend services and modern web applications.
 
-My work spans Java and Node.js services, React and Angular frontends, event-driven systems with Kafka, and containerized deployments on Kubernetes. I care about clean architecture, reliable systems, and software that stays maintainable as it grows.
+From pixels to production. I enjoy building software, solving complex problems, and understanding everything that happens in between.
 
 ### Technical skills
 
