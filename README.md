@@ -8,11 +8,11 @@
 
 <p>
   <a href="https://linkedin.com/in/jasmin-oruč-287774261">
-    <img src="./assets/linkedin-badge.svg" alt="LinkedIn" height="40" />
+    <img src="./assets/linkedin-badge.svg" alt="LinkedIn" width="138" height="40" />
   </a>
   &nbsp;
   <a href="https://joruc.com">
-    <img src="./assets/portfolio-badge.svg" alt="Portfolio" height="40" />
+    <img src="./assets/portfolio-badge.svg" alt="Portfolio" width="138" height="40" />
   </a>
 </p>
 
