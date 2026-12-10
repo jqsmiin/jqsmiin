@@ -7,8 +7,13 @@
 <p>Full-Stack Development · Distributed Systems · Cloud-Native Infrastructure</p>
 
 <p>
-  <a href="https://linkedin.com/in/jasmin-oruč-287774261"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square" alt="LinkedIn" /></a>
-  <a href="https://joruc.com"><img src="https://img.shields.io/badge/Portfolio-24292F?style=flat-square" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/jasmin-oruč-287774261">
+    <img src="./assets/linkedin-badge.svg" alt="LinkedIn" height="40" />
+  </a>
+  &nbsp;
+  <a href="https://joruc.com">
+    <img src="./assets/portfolio-badge.svg" alt="Portfolio" height="40" />
+  </a>
 </p>
 
 </div>
